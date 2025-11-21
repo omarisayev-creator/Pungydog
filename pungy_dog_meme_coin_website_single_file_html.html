@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pungy Dog — Meme Coin</title>
+  <meta name="description" content="Pungy Dog — the community-driven meme coin. Fun, fairlaunch, and paw-some." />
+  <meta property="og:title" content="Pungy Dog — Meme Coin" />
+  <meta property="og:description" content="Pungy Dog — the community-driven meme coin. Fun, fairlaunch, and paw-some." />
+  <meta property="og:image" content="/og-pungy-dog.png" />
+  <!-- Tailwind CDN for quick styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small flourish styles */
+    .gradient-blob { filter: blur(24px); opacity: .55 }
+    .btn-primary{ @apply bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold py-3 px-6 rounded-2xl shadow-lg }
+  </style>
+</head>
+<body class="bg-gray-900 text-gray-100 leading-relaxed">
+  <!-- Background blobs -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <svg class="absolute left-0 top-0 w-[42rem] h-[42rem] gradient-blob" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="g1" x1="0" x2="1">
+          <stop offset="0%" stop-color="#ffd86b"/>
+          <stop offset="100%" stop-color="#ff7eb6"/>
+        </linearGradient>
+      </defs>
+      <g transform="translate(300,300)">
+        <path d="M120,-165C157,-134,168,-84,174,-34C180,16,181,66,157,102C132,138,82,160,30,176C-22,191,-77,200,-125,180C-173,160,-215,112,-211,62C-207,12,-156,-40,-118,-78C-80,-116,-53,-140,-18,-165C17,-190,52,-215,104,-197C156,-179,84,-197,120,-165Z" fill="url(#g1)"/>
+      </g>
+    </svg>
+  </div>
+
+  <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <div class="w-12 h-12 bg-yellow-400 rounded-full flex items-center justify-center text-gray-900 font-extrabold">PD</div>
+      <div>
+        <h1 class="text-xl font-extrabold">Pungy Dog</h1>
+        <p class="text-xs text-gray-300">Meme coin • Community-driven • Fair launch</p>
+      </div>
+    </div>
+    <nav class="flex items-center gap-3">
+      <a href="#tokenomics" class="text-sm hover:underline">Tokenomics</a>
+      <a href="#roadmap" class="text-sm hover:underline">Roadmap</a>
+      <a href="#how-to-buy" class="text-sm hover:underline">How to buy</a>
+      <a href="#contact" class="text-sm hover:underline">Community</a>
+      <button id="copyAddr" class="ml-4 btn btn-primary px-4 py-2 rounded-2xl bg-yellow-400 text-gray-900">Copy Contract</button>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6">
+    <!-- Hero -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center py-12">
+      <div>
+        <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight">Pungy Dog — Sit. HODL. Moon.</h2>
+        <p class="mt-4 text-gray-300 text-lg">Pungy Dog is a fun, community-first meme token built for laughs and long-term vibes. Tokenomics designed for growth and community funding.</p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#how-to-buy" class="btn-primary">Buy PUNGY</a>
+          <a href="#tokenomics" class="px-6 py-3 rounded-2xl border border-gray-700 text-sm hover:bg-gray-800">Tokenomics</a>
+        </div>
+
+        <div class="mt-6 text-sm text-gray-400">
+          <strong>Contract:</strong> <span id="contract" class="font-mono">0xYOURCONTRACTHERE</span>
+        </div>
+
+        <div class="mt-4 text-xs text-gray-500">Not financial advice. DYOR. Always verify contract address before interacting.</div>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <div class="w-64 h-64 rounded-full bg-gradient-to-br from-yellow-400 to-pink-400 flex items-center justify-center shadow-2xl">
+          <!-- Logo placeholder -->
+          <div class="text-6xl font-extrabold text-gray-900">🐶</div>
+        </div>
+        <div class="mt-4 text-gray-400 text-sm text-center max-w-sm">Pungy Dog community — memes, Airdrops, NFT drops, and real-world merch when the moon arrives.</div>
+      </div>
+    </section>
+
+    <!-- Quick stats -->
+    <section class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8">
+      <div class="p-6 bg-gray-800 rounded-2xl text-center">
+        <div class="text-sm text-gray-400">Total Supply</div>
+        <div class="mt-2 font-extrabold text-2xl">1,000,000,000</div>
+      </div>
+      <div class="p-6 bg-gray-800 rounded-2xl text-center">
+        <div class="text-sm text-gray-400">Tax</div>
+        <div class="mt-2 font-extrabold text-2xl">2% Buy / 2% Sell</div>
+      </div>
+      <div class="p-6 bg-gray-800 rounded-2xl text-center">
+        <div class="text-sm text-gray-400">Liquidity</div>
+        <div class="mt-2 font-extrabold text-2xl">Locked</div>
+      </div>
+    </section>
+
+    <!-- Tokenomics -->
+    <section id="tokenomics" class="mt-12 bg-gradient-to-b from-gray-900/60 to-transparent p-6 rounded-2xl">
+      <h3 class="text-2xl font-bold">Tokenomics</h3>
+      <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-gray-800 p-6 rounded-xl">
+          <ul class="space-y-3 text-sm text-gray-300">
+            <li><strong>Total supply:</strong> 1,000,000,000 PUNGY</li>
+            <li><strong>Initial liquidity:</strong> 50% of collected funds</li>
+            <li><strong>Taxes:</strong> 2% Buy / 2% Sell</li>
+            <li><strong>Allocation:</strong>
+              <ul class="ml-4 list-disc text-gray-400">
+                <li>60% Liquidity</li>
+                <li>20% Community / Airdrops</li>
+                <li>10% Team (vested)</li>
+                <li>10% Marketing & Partnerships</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-gray-800 p-6 rounded-xl">
+          <h4 class="font-semibold">Why this split?</h4>
+          <p class="text-sm text-gray-300 mt-2">We keep liquidity high to reduce price manipulation, set aside community tokens for airdrops and events, and vest team tokens to align incentives.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section id="roadmap" class="mt-12">
+      <h3 class="text-2xl font-bold">Roadmap</h3>
+      <ol class="mt-6 space-y-4">
+        <li class="bg-gray-800 p-4 rounded-xl">
+          <strong>Phase 1 - Launch</strong>
+          <div class="text-sm text-gray-400">Token launch, liquidity lock, community channels open.</div>
+        </li>
+        <li class="bg-gray-800 p-4 rounded-xl">
+          <strong>Phase 2 - Community</strong>
+          <div class="text-sm text-gray-400">Airdrops, social campaigns, meme contests, NFT concept release.</div>
+        </li>
+        <li class="bg-gray-800 p-4 rounded-xl">
+          <strong>Phase 3 - Expand</strong>
+          <div class="text-sm text-gray-400">Merch store, CEX listings outreach, partnerships.</div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- How to buy -->
+    <section id="how-to-buy" class="mt-12 bg-gray-800 p-6 rounded-2xl">
+      <h3 class="text-2xl font-bold">How to buy PUNGY</h3>
+      <ol class="mt-4 list-decimal ml-6 text-sm text-gray-300 space-y-2">
+        <li>Get a wallet (MetaMask, Trust Wallet).</li>
+        <li>Buy BNB or ETH depending on the chain and connect to a DEX (PancakeSwap / Uniswap).</li>
+        <li>Import the contract address: <code class="bg-gray-900 px-2 py-1 rounded">0xYOURCONTRACTHERE</code>.</li>
+        <li>Swap and add slippage to 1-3% if needed for the first trades.</li>
+      </ol>
+
+      <div class="mt-6 flex gap-3">
+        <a href="#" class="px-5 py-3 rounded-xl border border-gray-700 hover:bg-gray-700 text-sm">Buy on PancakeSwap</a>
+        <a href="#" class="px-5 py-3 rounded-xl border border-gray-700 hover:bg-gray-700 text-sm">View on BscScan</a>
+      </div>
+    </section>
+
+    <!-- FAQ / Contact -->
+    <section id="contact" class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-gray-800 p-6 rounded-xl">
+        <h4 class="font-bold">FAQ</h4>
+        <details class="mt-3 text-sm text-gray-300"><summary class="cursor-pointer">Is Pungy Dog audited?</summary><div class="mt-2 text-gray-400">We plan to get third-party audits. Always check contract and audit status before investing.</div></details>
+        <details class="mt-3 text-sm text-gray-300"><summary class="cursor-pointer">Will there be NFTs?</summary><div class="mt-2 text-gray-400">Yes — community NFT drops are planned in Phase 2.</div></details>
+      </div>
+
+      <div class="bg-gray-800 p-6 rounded-xl flex flex-col justify-between">
+        <div>
+          <h4 class="font-bold">Join the Pack</h4>
+          <p class="mt-2 text-sm text-gray-300">Follow us and join the Discord to get the latest memes, airdrops, and announcements.</p>
+        </div>
+        <div class="mt-4 flex gap-3">
+          <a href="#" class="px-4 py-2 rounded-lg border border-gray-700">Discord</a>
+          <a href="#" class="px-4 py-2 rounded-lg border border-gray-700">X (Twitter)</a>
+          <a href="#" class="px-4 py-2 rounded-lg border border-gray-700">Telegram</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-12 py-6 text-center text-sm text-gray-500">
+      <div>© <span id="year"></span> Pungy Dog — Not financial advice. DYOR.</div>
+    </footer>
+  </main>
+
+  <script>
+    // Simple interactivity
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('copyAddr').addEventListener('click', async function(){
+      const addr = document.getElementById('contract').textContent.trim();
+      try{
+        await navigator.clipboard.writeText(addr);
+        this.textContent = 'Copied!';
+        setTimeout(()=> this.textContent = 'Copy Contract', 2000);
+      }catch(e){
+        alert('Copy failed — please select and copy the address manually.');
+      }
+    });
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    });
+  </script>
+</body>
+</html>
